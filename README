@@ -1,0 +1,15 @@
+Flutter--App — Personal Finance Tracker
+
+A personal finance tracker app built with Flutter, for tracking expenses, income, and budgets on Android and iOS.
+
+Features
+Expense and income tracking
+Budget management
+Multi-language support (l10n)
+Data import (e.g. Blue Coins import support)
+Google Drive sync
+Android home screen widgets
+Analytics and reporting
+Tech Stack
+Framework: Flutter (Dart)
+Platforms: Android, iOS
